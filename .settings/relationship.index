@@ -1,0 +1,271 @@
+[ {
+  "baseItem" : {
+    "id" : "_7XH7YLLwEe-e58hG3fZqpg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_DHhVkLLxEe-e58hG3fZqpg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg - dimension_compagny",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg - dimension_geography",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg - dimmension_temps",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw - ods_geography",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw - ods_meetings",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_LZqsgKxPEe-l-PhB7abiFA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA - sta_employees",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA - sta_geography",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA - sta_meetings",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_SFJzMKz2Ee-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_Wq6s0LC5Ee-pI8rrUfDwQw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ ]
+}, {
+  "baseItem" : {
+    "id" : "_aydrkK75Ee-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_bDTOsLLwEe-e58hG3fZqpg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_epgRYK6zEe-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw - toto",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_izRnwLCjEe-pI8rrUfDwQw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ ]
+}, {
+  "baseItem" : {
+    "id" : "_k_P6cLLwEe-e58hG3fZqpg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_mQAEoKXfEe-svZBeXG73Lw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_TayM4Ka1Ee-b5Yw9jkx6UA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_TayM4Ka1Ee-b5Yw9jkx6UA - ods_tr_pays",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_rGPQkKvOEe-tLebnbkwZZA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__vgi8KLAEe-UB7r1kdJ0iw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_sHmYgKziEe-a_P5ry_A_Pg - sta_employees",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_w-fToLLwEe-e58hG3fZqpg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_NhpRcLL5Ee-e58hG3fZqpg",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_w9a38KziEe-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_wTkVcLWwEe-6FPKnnzH3BA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_xAy8EKziEe-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_xERG0KziEe-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_xHVo8KziEe-a_P5ry_A_Pg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_wRqvAKxPEe-l-PhB7abiFA - sta_excluded_employees",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]
